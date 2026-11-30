@@ -1,5 +1,5 @@
 #include<cstdio>
-
+void awa();
 void greeting()
 {
     char name[100] = {}, input = ' ';
@@ -8,7 +8,7 @@ void greeting()
     while(scanf("%c", &input) != EOF)
     {
         if(input == '\n') break;
-        name[index] = input; 
+        name[index] = input;
         index += 1;
     }
 
